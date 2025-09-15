@@ -47,6 +47,14 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Cricket-themed colors
+        "cricket-gold": {
+          DEFAULT: "hsl(var(--cricket-gold))",
+          foreground: "hsl(var(--cricket-gold-foreground))",
+        },
+        "pitch-green": "hsl(var(--pitch-green))",
+        "cricket-orange": "hsl(var(--cricket-orange))",
+        "victory-gold": "hsl(var(--victory-gold))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -57,6 +65,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+      },
+      backgroundImage: {
+        "gradient-primary": "var(--gradient-primary)",
+        "gradient-accent": "var(--gradient-accent)",
+        "gradient-hero": "var(--gradient-hero)",
+      },
+      boxShadow: {
+        "primary": "var(--shadow-primary)",
+        "accent": "var(--shadow-accent)",
+        "gold": "var(--shadow-gold)",
       },
       borderRadius: {
         lg: "var(--radius)",
